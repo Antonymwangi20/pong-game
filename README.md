@@ -24,5 +24,7 @@ This is a simple Pong game implemented using HTML5 Canvas, JavaScript, and CSS.
 - You can modify `style.css` to change the appearance.
 - Edit `script.js` to tweak game mechanics or add new features.
 
----
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2f9d947d-f1ef-4736-bb33-fc71766253b5" />
+
 Enjoy playing Pong!
+
